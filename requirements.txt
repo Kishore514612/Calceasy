@@ -1,0 +1,6 @@
+Flask
+paddleocr
+paddlepaddle
+opencv-python
+Pillow
+numpy
